@@ -22,7 +22,7 @@
 <h3 align="center">Programming</h3>
 <p align="center">
   <img alt="Bash" src="https://img.shields.io/badge/-Bash-4EAA25?style=for-the-badge&logo=Bash&logoColor=white" />
-  <img alt="Bash" src="https://img.shields.io/badge/-Shell-4EAA25?style=for-the-badge&logo=Shell&logoColor=white" />
+  <img alt="Shell" src="https://img.shields.io/badge/-Shell-4EAA25?style=for-the-badge&logo=Shell&logoColor=white" />
   <img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img alt="PHP" src="https://img.shields.io/badge/-PHP-777BB4?style=for-the-badge&logo=PHP&logoColor=white" />
 </p>
